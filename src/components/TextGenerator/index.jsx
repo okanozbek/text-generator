@@ -23,7 +23,7 @@ const TextGenerator = () => {
 
   useEffect(() => {
     dispatch(fetchText({ paragraph, type }));
-  }, []);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
     <Box width="100%" mt={10}>
